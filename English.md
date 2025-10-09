@@ -2,7 +2,7 @@
 ****
 
 <b>[[TERMS_OF_USE]]</b><br>
-[[ModClientCompatibility]]<br>
+[[ClientSideSupport]]<br>
 
 ****
 [How to View Role Descriptions](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ViewRoleDesc)
