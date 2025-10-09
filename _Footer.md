@@ -1,0 +1,1 @@
+[English sidebar](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/English)
