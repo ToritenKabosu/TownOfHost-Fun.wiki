@@ -16,7 +16,7 @@ If the Vanish button is not used for X rounds after giving apples, Granny will s
 ◎ Corrode<br>
 　 Instantly kills all players who have received apples (Death reason: Poison).<br>
 ### Settings
-Kill Cooldown:
+Kill Cooldown:<br>
 Corrode Cooldown:<br>
 Max number of poisoned apples given per round:<br>
 Max number of Corrode uses per game:<br>
