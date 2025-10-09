@@ -27,7 +27,7 @@
 <h4>Roles in Among Us (Vanilla), TownOfHost, and TownOfHost-K</h4>
 ・ Shapeshifter<br>
 ・ Viper<br>
-※TOH-KのWikiページへ移動します<br>
+* You will be redirected to the official TOH-K Wiki page.<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
@@ -89,7 +89,7 @@
 ・ [[MadMedium]]<br>
 ・ [[MadScapegoater]]<br>
 <h4>Roles in Among Us (Vanilla), TownOfHost, and TownOfHost-K</h4>
-※TOH-KのWikiページへ移動します
+* You will be redirected to the official TOH-K Wiki page.<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドスニッチ">マッドスニッチ</a></li>
@@ -127,7 +127,7 @@
 ・ Scientist<br>
 ・ Tracker<br>
 ・ NoiseMaker<br>
-※TOH-KのWikiページへ移動します
+* You will be redirected to the official TOH-K Wiki page.<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
@@ -186,7 +186,7 @@
 ・ [[Seeker]]<br>
 ・ [[Yandere]]<br>
 <h4>Roles in Among Us (Vanilla), TownOfHost, and TownOfHost-K</h4>
-※TOH-KのWikiページへ移動します
+* You will be redirected to the official TOH-K Wiki page.<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
@@ -234,7 +234,7 @@
 ・ [[Weakling]]<br>
 
 <h4>AddOns in TownOfHost, and TownOfHost-K</h4>
-※TOH-KのWikiページへ移動します
+* You will be redirected to the official TOH-K Wiki page.<br>
 
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/徒党">徒党</a></li>
@@ -279,7 +279,7 @@
 ・ [[AkujoLovers]]<br>
 ・ [[AkujoKeep]]<br>
 <h4>TOH・TOHKの役職</h4>
-※TOH-KのWikiページへ移動します
+* You will be redirected to the official TOH-K Wiki page.<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/空虚者">空虚者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
