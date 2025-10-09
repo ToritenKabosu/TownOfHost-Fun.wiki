@@ -10,8 +10,8 @@ The basic structure remains the same.*
 ## Example of Attributes:<br><br>
 ![taking_desc1](https://github.com/user-attachments/assets/62cdb09e-4e41-4ecd-b330-7a15e3796119)
 ![taking_desc2](https://github.com/user-attachments/assets/1b41c80f-7add-4807-aad7-2c4d6e820a51)  
-(*Buff attribute… grants positive effects when applied*  
-*Debuff attribute… grants negative effects when applied*)
+(*Buff AddOn… grants positive effects when applied*  <br>
+*Debuff AddOn… grants negative effects when applied*)
 
 ### Ability Icon List
 | Icon | Activation Method                                   |
