@@ -3,8 +3,8 @@
 The basic structure remains the same.*
 
 ## Example of a Neutral Role:<br><br>
-![jellyfish_desc1](https://github.com/user-attachments/assets/90ce7a29-43fd-40f3-a4c2-bbd3be7c1a1e)
-![jellyfish_desc2](https://github.com/user-attachments/assets/ef6962d1-8a5f-4322-80c9-ac12ddcffd2a)  
+![jellyfish_desc1](https://github.com/user-attachments/assets/ca02bbc6-afdc-4985-a64f-6b743fcf893e)
+![jellyfish_desc2](https://github.com/user-attachments/assets/c56b6ace-20e3-45d2-92b5-ea67bf9e31c7)  
 (*Victory conditions usually exist only for neutral roles.*)<br>
 
 ## Example of Attributes:<br><br>
