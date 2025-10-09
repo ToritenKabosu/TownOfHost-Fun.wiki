@@ -16,7 +16,7 @@ The basic structure remains the same.*
 ### Ability Icon List
 | Icon | Activation Method                                   |
 |------|----------------------------------------------------|
-| ◎    | Activated by [one-click button](https://x.gd/bRLm0) |
+| ◎    | Activated by [one-click button](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/OneClickButtonEnglish) |
 | 〇    | Activated by shapeshifting                         |
 | △    | Activated by kill-related actions                  |
 | ★    | Always active                                      |
