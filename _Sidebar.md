@@ -1,5 +1,9 @@
 **[[Home]]**<br>
-<a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/Languages">🌐Languages</a>
+<details open>
+<summary>🌐Languages</summary>
+・ [[English]]
+</details>
+
 ****
 
 <b>[[利用規約]]</b><br>
