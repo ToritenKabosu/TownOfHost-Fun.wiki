@@ -295,9 +295,9 @@
 
 <details open>
 <summary>Features of TownOfHost-Fun</summary>
-・ [[CustomPromation]]<br>
+・ <a href=https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/CustomPromationEnglish/>CustomPromation</a><br>
 ・ [[ChatCommands]]<br>
-・ [ExclusivityOption(Ported from SuperNewRoles)](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ExclusivityOption/)<br>
+・ <a href=https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ExclusivityOption/>ExclusivityOption(Ported from SuperNewRoles)</a><br>
 </details>
 
 ****
