@@ -58,6 +58,10 @@ DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 - `./Resources/DiscordLogo_Background.png`
 - `./Resources/GithubLogo_Background.png`
 - `./Resources/MenuBackground.png`
+- `./Resources/GameButton/`内のすべてのファイル
+### 音声ファイルについて
+- `./Resources/Audios/FromOtoLogic/`フォルダ内のファイルは、[OtoLogic](https://otologic.jp/)様からお借りしております。<br>
+これらの音声ファイルを使用する場合は、各ファイルの借用元サイトからダウンロードのうえ、そちらの利用規約に従ってください。<br>
 
 ## ここに記載がないファイルについて
 上記に記載がないファイルは、主にTownOfHost-K様が制作されたものです。<br>
