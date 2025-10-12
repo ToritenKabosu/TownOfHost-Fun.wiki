@@ -1,4 +1,4 @@
-# Resourcesフォルダ内のファイルの使用について
+# 画像の使用ガイドライン
 以下の ファイル/フォルダのファイル は、「とり天/かぼす」が作成しています。<br>
 - `./Resources/TownOfHost-Fun.png`
 - `./Resources/April/`
