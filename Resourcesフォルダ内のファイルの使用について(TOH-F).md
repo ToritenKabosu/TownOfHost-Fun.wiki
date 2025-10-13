@@ -1,16 +1,23 @@
 # 画像の使用ガイドライン
+※MainSettings類は「とり天/かぼす」が製作し、「シェマー」さんが画像の調節を担当されています。<br>
+　使用に関するご相談は、お手数ですが「とり天/かぼす」と「シェマー」さんの両方にDMでご連絡ください。
+
 以下の ファイル/フォルダのファイル は、「とり天/かぼす」が作成しています。<br>
 - `./Resources/TownOfHost-Fun.png`
 - `./Resources/April/`
 - `./Resources/Button/ToritenAndKabosu/`
 - `./Resources/GameButton/`
 - `./Resources/Label/ToritenAndKabosu/`
+- `./Resources/Tab/`のMainSettings類※
 
 また、以下の ファイル/フォルダのファイル は、「海月」さんが作成されています。<br>
 - `./Resources/Button/Kurage/`
 
 また、以下の ファイル/フォルダのファイルは、「ぬーん」さんが作成されています。<br>
 - `./Resources/Tab/`のAddons類、Combinations類、Select.png以外
+
+また、以下の ファイル/フォルダのファイルは、「シェマー」さんが作成されています。<br>
+- `./Resources/Tab/`のAddons類、Combinations類、Lovers類
 
 これらの画像は、 TOH-Fを使用している配信・動画・募集画像/フォークMod などにおいて、基本的に使用を許可しています。<br>
 ただし、以下の条件を守るようお願いします。<br>
@@ -42,9 +49,12 @@ DiscordのDM機能で`@tunakankurage`又は`@toritenkabosu`までご連絡お願
 ### ぬーんさんが作成された画像の場合
 DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 (ユーザー名: `mk088828`)<br>
+### シェマーさんが作成された画像の場合
+DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
+(ユーザー名: `shiema0724`)
 
 ## 対象画像についての注意
-これは「とり天/かぼす」と「海月」さんと「ぬーん」さんが作成した画像に限ります。<br>
+これは「とり天/かぼす」と「海月」さんと「ぬーん」さんと「シェマー」さんが作成した画像に限ります。<br>
 <b>他の制作者による画像については、それぞれの制作者様にご確認ください。</b>
 
 ## その他のファイル
