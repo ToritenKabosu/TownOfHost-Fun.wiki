@@ -18,6 +18,7 @@
 
 また、以下の ファイル/フォルダのファイルは、「シェマー」さんが作成されています。<br>
 - `./Resources/Tab/`のAddons類、Combinations類、Lovers類
+- `./Resources/Button/SheMar/`
 
 これらの画像は、 TOH-Fを使用している配信・動画・募集画像/フォークMod などにおいて、基本的に使用を許可しています。<br>
 ただし、以下の条件を守るようお願いします。<br>
