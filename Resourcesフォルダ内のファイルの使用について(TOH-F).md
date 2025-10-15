@@ -1,5 +1,5 @@
 # 画像の使用ガイドライン
-※`./Resources/Tab/`のMainSettings類、`./Resources/Button/SheMar/Breaker_Ability.png`は「とり天/かぼす」が製作し、<br>
+※`./Resources/Tab/`のMainSettings類、`./Resources/Button/Shema/Breaker_Ability.png`は「とり天/かぼす」が製作し、<br>
 　「シェマー」さんが画像の調節を担当されています。<br>
 　使用に関するご相談は、お手数ですが「とり天/かぼす」と「シェマー」さんの両方にDMでご連絡ください。<br>
 
@@ -19,7 +19,7 @@
 
 また、以下の ファイル/フォルダのファイルは、「シェマー」さんが作成されています。<br>
 - `./Resources/Tab/`のAddons類、Combinations類、Lovers類
-- `./Resources/Button/SheMar/`
+- `./Resources/Button/Shema/`
 
 これらの画像は、 TOH-Fを使用している配信・動画・募集画像/フォークMod などにおいて、基本的に使用を許可しています。<br>
 ただし、以下の条件を守るようお願いします。<br>
