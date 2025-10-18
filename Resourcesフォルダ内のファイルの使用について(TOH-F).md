@@ -71,6 +71,7 @@ DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
 - `./Resources/GithubLogo_Background.png`
 - `./Resources/MenuBackground.png`
 - `./Resources/GameButton/`内のすべてのファイル
+- `./Resources/UpdateButton.png`
 ### 音声ファイルについて
 - `./Resources/Audios/FromOtoLogic/`フォルダ内のファイルは、[OtoLogic](https://otologic.jp/)様からお借りしております。<br>
 
