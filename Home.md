@@ -2,7 +2,7 @@
 TownOfHost-FunのWikiにようこそ！<br>
 こちらでは役職や仕様の説明をしています。<br>
 ![TOHF-Logo](https://github.com/user-attachments/assets/405d6eea-b030-4f1d-b2af-9db6dcdae80f)
-※このwikiはテスト用です
+
 
 ## 最新Releaseは[こちら](https://github.com/ToritenKabosu/TownOfHost-Fun/releases/latest/)
 
