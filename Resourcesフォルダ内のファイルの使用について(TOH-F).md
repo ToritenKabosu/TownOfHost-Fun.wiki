@@ -54,6 +54,9 @@ DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 ### シェマーさんが作成された画像の場合
 DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
 (ユーザー名: `shiema0724`)
+### 作成者の記載がない場合
+DiscordのDM機能で、一度`@toritenkabosu`までご連絡お願いします。<br>
+(ユーザー名: `toritenkabosu`)<br>
 
 ## 対象画像についての注意
 これは「とり天/かぼす」と「海月」さんと「ぬーん」さんと「シェマー」さんが作成した画像に限ります。<br>
@@ -61,7 +64,7 @@ DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
 
 ## その他のファイル
 ### Github/Discord/Youtubeのロゴについて
-<a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クレジット#メニュー画面のgithubdiscordアイコンについて">クレジット</a>にも記載してある通り、`./Resources/GithubLogo.png`、`./Resources/DiscordLogo.png`はそれぞれの公式サイトから取得した公式ロゴです。<br>
+<a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クレジット#メニュー画面のgithubdiscordアイコンについて">クレジット</a>にも記載してある通り、`./Resources/GithubLogo.png`、`./Resources/DiscordLogo.png`、`./Resources/YoutubeLogo.png`はそれぞれの公式サイトから取得した公式ロゴです。<br>
 <b>これらのロゴを使用する際は、本ModのResourcesフォルダからではなく、以下の公式配布ページからダウンロードし、各サービスの利用条件に従ってください。</b><br>
 [Githubロゴ配布ページ](https://github.com/logos)<br>
 [Discordロゴ配布ページ](https://discord.com/branding)<br>
@@ -70,6 +73,7 @@ DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
 以下の画像を、上記の禁止事項の例外とします<br>
 - `./Resources/DiscordLogo_Background.png`
 - `./Resources/GithubLogo_Background.png`
+- `./Resources/YoutubeLogo_Background.png`
 - `./Resources/MenuBackground.png`
 - `./Resources/GameButton/`内のすべてのファイル
 - `./Resources/UpdateButton.png`
