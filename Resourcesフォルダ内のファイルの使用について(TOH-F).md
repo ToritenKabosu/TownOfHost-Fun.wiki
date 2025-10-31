@@ -60,11 +60,12 @@ DiscordのDM機能で`@shiema0724`までご連絡お願いします。<br>
 <b>他の制作者による画像については、それぞれの制作者様にご確認ください。</b>
 
 ## その他のファイル
-### Github/Discordのロゴについて
+### Github/Discord/Youtubeのロゴについて
 <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クレジット#メニュー画面のgithubdiscordアイコンについて">クレジット</a>にも記載してある通り、`./Resources/GithubLogo.png`、`./Resources/DiscordLogo.png`はそれぞれの公式サイトから取得した公式ロゴです。<br>
 <b>これらのロゴを使用する際は、本ModのResourcesフォルダからではなく、以下の公式配布ページからダウンロードし、各サービスの利用条件に従ってください。</b><br>
 [Githubロゴ配布ページ](https://github.com/logos)<br>
 [Discordロゴ配布ページ](https://discord.com/branding)<br>
+[Youtubeロゴ配布ページ](https://brand.youtube/#youtubelogo)<br>
 ### Github/Discordのロゴの背景、MenuBackground.pngについて
 以下の画像を、上記の禁止事項の例外とします<br>
 - `./Resources/DiscordLogo_Background.png`
