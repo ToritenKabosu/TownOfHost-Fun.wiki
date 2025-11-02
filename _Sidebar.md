@@ -320,7 +320,6 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 <summary>TOH-Fの機能</summary>
 ・ [[CustomPromation]]<br>
 ・ [[チャットコマンド]]<br>
-・ [[排他設定(SNRより移植)]]<br>
 </details>
 
 ****
