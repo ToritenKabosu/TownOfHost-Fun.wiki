@@ -1,0 +1,1 @@
+The English Wiki is [here](https://github.com/ToritenKabosu/TOH-F_English_wiki/wiki/).
