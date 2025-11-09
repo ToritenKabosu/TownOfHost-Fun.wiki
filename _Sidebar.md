@@ -156,6 +156,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ディクテーター">ディクテーター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ホワイトハッカー">ホワイトハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天秤">天秤</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/観察者">観察者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>
@@ -228,7 +229,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">ア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">藁人形</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
@@ -257,6 +258,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一匹狼">一匹狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクティング">コネクティング</a></li>
