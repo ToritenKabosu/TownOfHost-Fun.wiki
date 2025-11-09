@@ -220,6 +220,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワーカホリック">ワーカホリック</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サンタクロース">サンタクロース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
