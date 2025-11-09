@@ -228,6 +228,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">ア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
