@@ -1,1 +1,2 @@
-[English sidebar](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/English)
+Languages:<br>
+[English](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/English)
