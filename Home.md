@@ -23,3 +23,6 @@ TownOfHost, TownOfHost-Kの役職や機能については[こちら](https://git
 **TownOfHost-Funで起きたバグは本家やTOH-K,他MODには報告しないでまずはTownOfHost-Funに報告してください。**<br>
 
 また、TownOfHost-Funに関する質問、バグ報告は基本、Discordでのみ受け付けております。<br>
+
+
+<br>
