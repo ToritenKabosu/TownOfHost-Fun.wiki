@@ -22,7 +22,7 @@ TownOfHost, TownOfHost-Kの役職や機能については[こちら](https://git
 ※TownOfHost-Kは[TownOfHost](https://github.com/tukasa0001/TownOfHost)に役職や機能など追加したModです。<br>
 **TownOfHost-Funで起きたバグは本家やTOH-K,他MODには報告しないでまずはTownOfHost-Funに報告してください。**<br>
 
-また、TownOfHost-Funに関する質問、バグ報告は基本、Discordでのみ受け付けております。<br>
+また、TownOfHost-Funに関する質問、バグ報告は、基本TOHFのDiscordでのみ受け付けております。<br>
 
 
 <br>
