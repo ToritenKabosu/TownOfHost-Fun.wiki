@@ -296,6 +296,8 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/属性を付与する">属性を付与する</a></li>
 </ul>
 
+<summary>コンビネーション</summary>
+
 </details>
 
 <details close>
