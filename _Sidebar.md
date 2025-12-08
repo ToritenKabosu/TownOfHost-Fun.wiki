@@ -243,6 +243,15 @@
 </details>
 
 <details close>
+<summary>コンビネーション役職</summary>
+<h4>TOH-Fの役職</h4>
+・ [[]]<br>
+<h4>TOH・TOHKの属性</h4>
+※TOH-KのWikiページへ移動します
+</ul>
+</details>
+
+<details close>
 <summary>属性</summary>
 <h4>TOH-Fの役職</h4>
 ・ [[ディギング]]<br>
@@ -295,9 +304,15 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スラッカー">スラッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/属性を付与する">属性を付与する</a></li>
 </ul>
+</details>
 
-<summary>コンビネーション</summary>
+<details close>
+<summary>幽霊役職</summary>
+<h4>TOH-Fの役職</h4>
+・ [[]]<br>
 
+<h4>TOH・TOHKの役職</h4>
+※TOH-KのWikiページへ移動します
 </details>
 
 <details close>
