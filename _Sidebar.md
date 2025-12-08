@@ -248,6 +248,7 @@
 ・ [[]]<br>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
+<ul>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アサシンとマーリン">アサシンとマーリン</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/愚か者と鵺">愚か者と鵺</a></li>
