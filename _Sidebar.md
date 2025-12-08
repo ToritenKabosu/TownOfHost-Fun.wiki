@@ -313,6 +313,9 @@
 
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
+[アサシンとマーリン](https://github.com/KYMario/TownOfHost-K/wiki/アサシンとマーリン)
+
 </details>
 
 <details close>
