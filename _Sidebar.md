@@ -320,10 +320,11 @@
 
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アシスティングエンジェル">アシスティングエンジェル</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
-
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲームマスター">ゲームマスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモントラッカー">デーモントラッカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモンクラッシャー">デーモンクラッシャー</a></li>
+</ul>
 </details>
 
 <details close>
