@@ -316,11 +316,13 @@
 <details close>
 <summary>幽霊役職</summary>
 <h4>TOH-Fの役職</h4>
-・ [[]]<br>
+・ [[ゴーストアロンガー]]<br>
 
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
-
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アシスティングエンジェル">アシスティングエンジェル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
 
 </details>
 
