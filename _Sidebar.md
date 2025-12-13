@@ -245,7 +245,7 @@
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOH-Fの役職</h4>
-・ [[]]<br>
+・ [[???]]<br>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
