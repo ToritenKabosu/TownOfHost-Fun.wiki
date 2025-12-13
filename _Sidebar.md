@@ -324,6 +324,14 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲームマスター">ゲームマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモントラッカー">デーモントラッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモンクラッシャー">デーモンクラッシャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモンベンター">デーモンベンター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デーモンサポーター">デーモンサポーター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アシスティングエンジェル">アシスティングエンジェル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストボタナー">ゴーストボタナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストノイズセンダー">ゴーストノイズセンダー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストリセッター">ゴーストリセッター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストルーモア">ゴーストルーモア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/守護天使">守護天使</a></li>
 </ul>
 </details>
 
