@@ -14,7 +14,7 @@
 [[現在問題が確認/バグの起きる可能性の高い役職]]<br>
 
 <details close>
-<summer>インポスター陣営</summer>
+<summary>インポスター陣営</summary>
 TOH-Fの役職
 - [[林檎売りの老婆]]<br>
 - [[ビッグバン]]<br>
