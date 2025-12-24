@@ -40,7 +40,7 @@
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
-  ┗<a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a>
+  ┗ ・ <a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャンパー">ジャンパー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルハッカー">イビルハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルトラッカー">イビルトラッカー</a></li>
