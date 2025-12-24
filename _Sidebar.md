@@ -16,23 +16,23 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fの役職</h4>
-・ [[林檎売りの老婆]]<br>
-・ [[ビッグバン]]<br>
-・ [[運転手]]<br>
-・ [[サイバーテロ]]<br>
-・ [[イビルマニピュレーター]]<br>
-・ [[イビルレポーター]]<br>
-・ [[フレイムキラー]]<br>
-・ [[殉教者]]<br>
-・ [[ピーラー]]<br>
-・ [[ペットマスター]]<br>
-・ [[リモートボンバー]]<br>
-・ [[冷酷な狼]]<br>
-・ [[スカベンジャー]]<br>
-・ [[サバイブキラー]]<br>
-・ [[フィナーレ]]<br>
-・ [[ベントコネクター]]<br>
-・ [[パラサイター]]<br>
+- [[林檎売りの老婆]]<br>
+- [[ビッグバン]]<br>
+- [[運転手]]<br>
+- [[サイバーテロ]]<br>
+- [[イビルマニピュレーター]]<br>
+- [[イビルレポーター]]<br>
+- [[フレイムキラー]]<br>
+- [[殉教者]]<br>
+- [[ピーラー]]<br>
+- [[ペットマスター]]<br>
+- [[リモートボンバー]]<br>
+- [[冷酷な狼]]<br>
+- [[スカベンジャー]]<br>
+- [[サバイブキラー]]<br>
+- [[フィナーレ]]<br>
+- [[ベントコネクター]]<br>
+- [[パラサイター]]<br>
 - - [[ハイジャックインポスター]]
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 ・ シェイプシフター<br>
@@ -40,7 +40,7 @@
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
- ┗<li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャンパー">ジャンパー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルハッカー">イビルハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルトラッカー">イビルトラッカー</a></li>
