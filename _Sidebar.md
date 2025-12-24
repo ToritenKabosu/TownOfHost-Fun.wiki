@@ -15,7 +15,7 @@
 
 <details close>
 <summary>インポスター陣営</summary>
-TOH-Fの役職
+<h4>TOH-Fの役職</h4>
 - [[林檎売りの老婆]]<br>
 - [[ビッグバン]]<br>
 - [[運転手]]<br>
