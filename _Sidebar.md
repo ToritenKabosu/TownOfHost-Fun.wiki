@@ -33,14 +33,14 @@
 ・ [[フィナーレ]]<br>
 ・ [[ベントコネクター]]<br>
 ・ [[パラサイター]]<br>
-- -[[ハイジャックインポスター]]<br>
+- - [[ハイジャックインポスター]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 ・ シェイプシフター<br>
 ・ バイパー<br>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
+ ┗<li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャンパー">ジャンパー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルハッカー">イビルハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルトラッカー">イビルトラッカー</a></li>
