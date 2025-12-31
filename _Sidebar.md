@@ -284,7 +284,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタック">スタック</a></li>
-  ==Buff==
+  <li>==Buff==</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一匹狼">一匹狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
@@ -302,7 +302,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライティング">ライティング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ムーン">ムーン</a></li>
-  ==Debuff==
+  <li>==Debuff==</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アムネシア">アムネシア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ニュース">ニュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スロースターター">スロースターター</a></li>
