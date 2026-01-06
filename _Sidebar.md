@@ -267,7 +267,7 @@
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ">ラバーズ</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
 <h4>期間限定のTOHKの役職</h4>
-  <li>[[カメレオン]]</li>
+  <li>[[織姫と彦星]]</li>
 </ul>
 </details>
 
