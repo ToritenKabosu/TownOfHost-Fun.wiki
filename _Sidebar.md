@@ -91,6 +91,8 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ボーダーキラー">ボーダーキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デクレッシェンド">デクレッシェンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インポスター役職の設定">インポスター役職の設定</a></li>
+<h4>期間限定のTOHKの役職</h4>
+  <li>[[スピードスター]]</li>
 </ul>
 </details>
 <details close>
