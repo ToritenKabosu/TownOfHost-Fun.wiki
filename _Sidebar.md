@@ -196,6 +196,9 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター">ベントマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー">ベントオープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
+<h4>期間限定のTOHKの役職</h4>
+  <li>[[ケーキ屋]]</li>
+  <li>[[フォーチュナー]]</li>
 </ul>
 </details>
 <details close>
@@ -245,6 +248,8 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">藁人形</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
+<h4>期間限定のTOHKの役職</h4>
+  <li>[[カメレオン]]</li>
 </ul>
 </details>
 
@@ -261,6 +266,8 @@
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/片思い">片思い</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ">ラバーズ</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
+<h4>期間限定のTOHKの役職</h4>
+  <li>[[カメレオン]]</li>
 </ul>
 </details>
 
