@@ -36,8 +36,8 @@
 ・ [[パラサイター]]<br>
 ┗ ・ [[ハイジャックインポスター]]
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
-・ シェイプシフター<br>
-・ バイパー<br>
+・ [[シェイプシフター]]<br>
+・ [[バイパー]]<br>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
@@ -143,10 +143,10 @@
 ・ [[霊媒師]]<br>
 ・ [[救済者]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
-・ エンジニア<br>
-・ 科学者<br>
-・ トラッカー<br>
-・ ノイズメーカー<br>
+・ [[エンジニア]]<br>
+・ [[科学者]]<br>
+・ [[トラッカー]]<br>
+・ [[ノイズメーカー]]<br>
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
