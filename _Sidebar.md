@@ -147,7 +147,8 @@
 ・ [[科学者]]<br>
 ・ [[トラッカー]]<br>
 ・ [[ノイズメーカー]]<br>
-
+・ [[探偵]]<br>
+<br>
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
