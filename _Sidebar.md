@@ -300,7 +300,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタック">スタック</a></li>
   <li>==Buff==</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一匹狼">一匹狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクティング">コネクティング</a></li>
@@ -320,6 +319,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アムネシア">アムネシア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ニュース">ニュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スロースターター">スロースターター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一匹狼">一匹狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノットヴォウター">ノットヴォウター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレクター">イレクター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インフォプアー">インフォプアー</a></li>
