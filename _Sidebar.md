@@ -91,8 +91,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ボーダーキラー">ボーダーキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デクレッシェンド">デクレッシェンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インポスター役職の設定">インポスター役職の設定</a></li>
-<h4>期間限定のTOHKの役職</h4>
-  <li>[[スピードスター]]</li>
 </ul>
 </details>
 <details close>
@@ -198,9 +196,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター">ベントマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー">ベントオープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
-<h4>期間限定のTOHKの役職</h4>
-  <li>[[ケーキ屋]]</li>
-  <li>[[フォーチュナー]]</li>
 </ul>
 </details>
 <details close>
@@ -250,8 +245,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">藁人形</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
-<h4>期間限定のTOHKの役職</h4>
-  <li>[[カメレオン]]</li>
 </ul>
 </details>
 
@@ -268,8 +261,6 @@
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/片思い">片思い</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ">ラバーズ</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
-<h4>期間限定のTOHKの役職</h4>
-  <li>[[織姫と彦星]]</li>
 </ul>
 </details>
 
@@ -368,6 +359,12 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
+<h4>TOHKの期間限定役職</h4>
+  <li>[[スピードスター]]</li>
+  <li>[[ケーキ屋]]</li>
+  <li>[[フォーチュナー]]</li>
+  <li>[[カメレオン]]</li>
+  <li>[[織姫と彦星]]</li>
 </ul>
 </details>
 
