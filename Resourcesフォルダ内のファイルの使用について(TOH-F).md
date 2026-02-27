@@ -20,6 +20,8 @@
 また、以下の ファイル/フォルダのファイルは、「シェマー」さんが作成されています。<br>
 - `./Resources/Tab/`のAddons類、Combinations類、Lovers類
 - `./Resources/Button/Shema/`
+- `.Resources/BugReport.png`
+- `.Resources/BugReport_Hover.png`
 
 これらの画像は、 TOH-Fを使用している配信・動画・募集画像/フォークMod などにおいて、基本的に使用を許可しています。<br>
 ただし、以下の条件を守るようお願いします。<br>
@@ -77,11 +79,14 @@ DiscordのDM機能で、一度`@toritenkabosu`までご連絡お願いします�
 - `./Resources/MenuBackground.png`
 - `./Resources/GameButton/`内のすべてのファイル
 - `./Resources/UpdateButton.png`
+- `./Resources/UpdateButton_Hover.png`
+- `./Resources/OptionUpperCover.png`
+- `./Resources/OptionLowerCover.png`
 ### 音声ファイルについて
 - `./Resources/Audios/FromOtoLogic/`フォルダ内のファイルは、[OtoLogic](https://otologic.jp/)様からお借りしております。<br>
 
 これらの音声ファイルを使用する場合は、各ファイルの借用元サイトからダウンロードのうえ、そちらの利用規約に従ってください。<br>
 
 ## ここに記載がないファイルについて
-上記に記載がないファイルは、主にTownOfHost-K様が制作されたものです。<br>
+上記に記載がないファイルは、TownOfHost-Kの開発者様が制作されたものです。<br>
 使用条件については、[こちらのガイドライン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9C%E3%82%BF%E3%83%B3%E7%AD%89%E3%81%AE%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認ください。
