@@ -393,7 +393,7 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 ・ [[タスクヒントのカスタマイズ機能]]<br>
 ・ [[猿凸禁止表記]]<br>
 ・ [[ゲーム内報告・提案機能]]<br>
-　 ┗ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ゲーム内報告・提案機能#ゲーム内報告機能に関するデータの取り扱いについて">ゲーム内報告機能に関するデータの取り扱いについて</a>
+　 ┗ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ゲーム内報告・提案機能#ゲーム内報告機能に関するデータの取り扱いについて">ゲーム内報告機能のデータ取扱いについて</a>
 </details>
 
 ****
