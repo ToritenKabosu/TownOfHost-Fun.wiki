@@ -381,7 +381,7 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 
 [[キルできるニュートラル一覧]]<br>
 [[死因一覧]]<br>
-[[専門用語一覧]]<br>
+[(Among Us)専門用語一覧](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/専門用語一覧)<br>
 
 ****
 
