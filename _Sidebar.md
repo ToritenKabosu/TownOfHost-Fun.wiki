@@ -318,6 +318,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレクター">イレクター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インフォプアー">インフォプアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノンレポート">ノンレポート</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サングラス">サングラス</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トランスパレント">トランスパレント</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーター">ウォーター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/クラムシー">クラムシー</a></li>
