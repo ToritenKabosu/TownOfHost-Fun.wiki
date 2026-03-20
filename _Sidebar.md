@@ -168,6 +168,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ホワイトハッカー">ホワイトハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天秤">天秤</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/観察者">観察者</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アナライザー">アナライザー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>
