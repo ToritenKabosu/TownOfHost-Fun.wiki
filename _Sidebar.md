@@ -81,6 +81,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マフィア">マフィア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カリスマスター">カリスマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/大狼">大狼</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンフォーチュナー">アンフォーチュナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアルキラー">シリアルキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バウンティハンター">バウンティハンター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カーサー">カーサー</a></li>
