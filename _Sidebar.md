@@ -298,6 +298,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パワフル">パワフル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクティング">コネクティング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォッチング">ウォッチング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プラスポート">プラスポート</a></li>
