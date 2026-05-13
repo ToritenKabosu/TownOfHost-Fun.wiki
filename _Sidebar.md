@@ -225,6 +225,7 @@ Wiki最終編集バージョン:v3.0.5.0β
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルウルフ">ジャッカルウルフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール">ジャッカルドール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー">カウントキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
