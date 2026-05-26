@@ -192,6 +192,7 @@ Wiki最終編集バージョン:v3.0.5.0β
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライター">ライター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター">スピードブースター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
@@ -367,7 +368,6 @@ Wiki最終編集バージョン:v3.0.5.0β
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/空虚者">空虚者</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狐">狐</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
