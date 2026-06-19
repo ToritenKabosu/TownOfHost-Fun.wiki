@@ -274,14 +274,14 @@ Wiki最終編集バージョン:v3.0.5.0β
 <details close>
 <summary>属性</summary>
 <h4>TOH-Fの役職</h4>
-・ ==buff==<br>
+・ <b>==BUFF==</b><br>
 ・ [[ディギング]]<br>
 ・ [[ディレイ]]<br>
 ・ [[シャイン]]<br>
 ・ [[テイキング]]<br>
 ・ [[タイムキーピング]]<br>
 ・ [[トイレット]]<br>
-・ ==debuff==<br>
+・ <b>==DEBUFF==</b><br>
 ・ [[フェイラー]]<br>
 ・ [[ノンカウンティング]]<br>
 ・ [[ウィークリング]]<br>
@@ -298,7 +298,7 @@ Wiki最終編集バージョン:v3.0.5.0β
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタック">スタック</a></li>
-  <li>==Buff==</li>
+  <li><b>==BUFF==</b></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
@@ -316,7 +316,7 @@ Wiki最終編集バージョン:v3.0.5.0β
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライティング">ライティング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ムーン">ムーン</a></li>
-  <li>==Debuff==</li>
+  <li><b>==DEBUFF==</b></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アムネシア">アムネシア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ニュース">ニュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スロースターター">スロースターター</a></li>
@@ -369,7 +369,7 @@ Wiki最終編集バージョン:v3.0.5.0β
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
-  <li>==期間限定役職==</li>
+  <li><b>==期間限定役職==</b></li>
   <li>[[スピードスター]]</li>
   <li>[[ケーキ屋]]</li>
   <li>[[カメレオン]]</li>
