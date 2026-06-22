@@ -258,7 +258,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOH-Fの役職</h4>
-・ [[???]]<br>
+・ [???](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/Nothing)<br>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
