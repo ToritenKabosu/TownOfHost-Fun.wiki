@@ -1,4 +1,4 @@
-Wiki最終編集バージョン:v3.0.5.0β<br>
+Wiki最終対応バージョン:v3.0.5.0.β<br>
 **[[Home]]**<br>
 <details open>
 <summary>🌐Languages</summary>
