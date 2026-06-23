@@ -1,3 +1,4 @@
+Wiki最終編集バージョン:v3.0.5.0β<br>
 **[[Home]]**<br>
 <details open>
 <summary>🌐Languages</summary>
@@ -10,9 +11,6 @@
 [[役職説明の見方]]<br>
 [[現在問題が確認/バグの起きる可能性の高い役職]]<br>
 [[速報]]<br>
-****
-Wiki最終編集バージョン:v3.0.5.0β
-****
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fで追加された役職</h4>
