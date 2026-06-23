@@ -15,7 +15,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 ****
 <details close>
 <summary>インポスター陣営</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[林檎売りの老婆]]<br>
 ・ [[ビッグバン]]<br>
 ・ [[ショーファー]]<br>
@@ -97,7 +97,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[マッドマニピュレーター]]<br>
 ・ [[マッドマルター]]<br>
 ・ [[マッドミディアム]]<br>
@@ -126,7 +126,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[バグシェリフ]]<br>
 ・ [[カウントシェリフ]]<br>
 ・ [[ナイスゲッサー]]<br>
@@ -206,7 +206,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 </details>
 <details close>
 <summary>ニュートラル陣営</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[悪女]]<br>
 ・ [[盗撮魔]]<br>
 ・ [[クラゲ]]<br>
@@ -257,7 +257,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 
 <details close>
 <summary>コンビネーション役職</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/Nothing">???</a>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
@@ -273,7 +273,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 
 <details close>
 <summary>属性</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ <b>==BUFF==</b><br>
 ・ [[ディギング]]<br>
 ・ [[ディレイ]]<br>
@@ -336,7 +336,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 
 <details close>
 <summary>幽霊役職</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[ゴーストアロンガー]]<br>
 
 <h4>TOH・TOHKの役職</h4>
@@ -358,7 +358,7 @@ Wiki最終編集バージョン:v3.0.5.0β
 
 <details close>
 <summary>その他の役職/属性</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Fで追加された役職</h4>
 ・ [[悪女ラバーズ]]<br>
 ・ [[悪女キープ]]<br>
 <h4>TOH・TOHKの役職</h4>
