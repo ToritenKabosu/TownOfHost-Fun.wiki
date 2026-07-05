@@ -405,17 +405,7 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 ・ [[猿凸禁止表記]]<br>
 ・ [[ゲーム内報告・提案機能]]<br>
 　 ┗ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ゲーム内報告・提案機能#ゲーム内報告機能に関するデータの取り扱いについて">ゲーム内報告機能のデータ取扱いについて</a>
-<h4>TOH・TOH-Kの機能</h4>
-・ [[WebHook]]<br>
-・ [[テンプレート]]<br>
-・ [[クライアント設定]]<br>
-　 ┗ [[Mod機能の設定]]<br>
-・ [[読み上げ]]<br>
-・ [[DenyName/BANList/ホワイトリスト]]<br>
-・ [[試合結果画像保存]]<br>
-・ [[カスタムスポーン]]<br>
-・ [[STREAM]]<br>
-・ [[役職説明/実績]]<br>
+
 </details>
 
 ****
