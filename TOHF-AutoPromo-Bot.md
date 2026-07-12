@@ -1,5 +1,5 @@
 # TOHF-AutoPromo-Bot
-「TOHF-AutoPromo-Bot」というDiscord Botと連携することで、ルームコードやその他情報を設定されたDiscordチャンネルへ自動で掲載できます。<br/>
+「TOHF-AutoPromo-Bot」というDiscord Botと連携することで、ルームコードやその他情報を設定されたDiscordチャンネルへ自動でメッセージ送信できます。<br/>
 ## 設定方法
 ### APIキーを発行する
 Bot連携にはAPIキーの発行が必要です。まずは、以下の手順に従ってAPIキーを発行しましょう。<br/>
