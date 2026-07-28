@@ -12,6 +12,7 @@ Wiki最終対応バージョン:v3.0.6.0.β<br>
 <!--site:details:役職関連-->
 [[役職説明の見方]]<br>
 [[現在問題が確認・バグの起きる可能性の高い役職]]<br>
+[[範囲について]]
 <!--site:details:役職一覧-->
 <details close>
 <summary>インポスター陣営</summary>
