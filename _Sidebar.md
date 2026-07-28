@@ -11,6 +11,7 @@ Wiki最終対応バージョン:v3.0.6.0.β<br>
 [[役職説明の見方]]<br>
 [[現在問題が確認・バグの起きる可能性の高い役職]]<br>
 [[速報]]<br>
+<!--details:役職一覧-->
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Fで追加された役職</h4>
@@ -375,6 +376,7 @@ Wiki最終対応バージョン:v3.0.6.0.β<br>
   <li>[[織姫と彦星]]</li>
 </ul>
 </details>
+<!--/details-->
 
 <details close>
 <summary>追加設定</summary>
