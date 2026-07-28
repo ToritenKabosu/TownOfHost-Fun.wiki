@@ -399,8 +399,12 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 
 ****
 
+<!--site:rejected-->
 <details open>
 <summary>Mod機能</summary>
+<!--site:/rejected-->
+<!--site:details:Mod機能-->
+
 <h4>TOH-Fの機能</h4>
 ・ [[追加設定]]<br>
 ・ [[Mod機能の設定]]<br>
