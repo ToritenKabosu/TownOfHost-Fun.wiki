@@ -415,20 +415,31 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 </details>
 
 ****
+<!--site:reject-->
 開発関連
+<!--site:/reject-->
+<!--site:details:開発関連-->
 - [[ソースコードとは]]
 - [[Resourcesフォルダ内のファイルの使用について(TOH-F)]]
 - [[役職の移植について]]
+<!--site:/details-->
 
 ****
-
+<!--site:reject-->
 役職提案<br>
+<!--site:/reject-->
+<!--site:details:役職提案-->
 - [[技術的に可能・不可能なこと]]<br>
+<!--site:/details-->
 
 ****
-クレジット等
+<!--site:reject-->
+クレジット等<br>
+<!--site:/reject-->
+<!--site:details:クレジット等-->
 - [[クレジット]]
 - [[開発者]]
+<!--site:/details-->
 ****
 - [[その他サービス]]
 - [[カラーコード]]
