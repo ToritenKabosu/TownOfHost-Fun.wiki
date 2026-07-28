@@ -338,7 +338,7 @@ Wiki最終対応バージョン:v3.0.7.0.β<br>
 <details close>
 <summary>幽霊役職</summary>
 <h4>TOH-Fで追加された役職</h4>
-
+・ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/Nothing">???</a>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
