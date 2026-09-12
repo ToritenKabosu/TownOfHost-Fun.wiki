@@ -9,7 +9,6 @@ Wiki最終対応バージョン:v3.0.7.0.β<br>
 
 <b>[[利用規約]]</b><br>
 [[速報]]<br>
-[[範囲について]]<br>
 <!--site:details:役職関連-->
 [[役職説明の見方]]<br>
 [[現在問題が確認・バグの起きる可能性の高い役職]]<br>
@@ -396,6 +395,7 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 
 [[キルできるニュートラル一覧]]<br>
 [[死因一覧]]<br>
+[[範囲について]]<br>
 <!--site:/details-->
 [(Among Us)専門用語一覧](https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/専門用語一覧)<br>
 
