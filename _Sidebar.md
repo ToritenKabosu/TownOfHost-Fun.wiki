@@ -71,7 +71,6 @@ Wiki最終対応バージョン:v3.0.7.0.β<br>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/メアー">メアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プログレスキラー">プログレスキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インサイダー">インサイダー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モグラ">モグラ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンチレポーター">アンチレポーター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレイサー">イレイサー</a></li>
@@ -245,7 +244,6 @@ Wiki最終対応バージョン:v3.0.7.0.β<br>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
@@ -366,6 +364,8 @@ Wiki最終対応バージョン:v3.0.7.0.β<br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/空虚者">空虚者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狐">狐</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
