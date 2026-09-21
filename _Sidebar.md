@@ -415,8 +415,7 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 ・ [[メッセージ分割量設定]]<br>
 ・ [[タスクヒントのカスタマイズ機能]]<br>
 ・ [[猿凸禁止表記]]<br>
-・ [[ゲーム内報告・提案機能]]<br>
-　 ┗ <a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/ゲーム内報告・提案機能#ゲーム内報告機能に関するデータの取り扱いについて">ゲーム内報告機能のデータ取扱いについて</a><br>
+・ [[[Webサイトでの問い合わせについて](https://town-of-host-fun.web.app/report-policy)]]<br>
 ・ [[TOHF-AutoPromo-Bot]]<br>
 ・ [[メニューのクルーで遊べる機能]]<br>
 </details>
