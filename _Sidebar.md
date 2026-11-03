@@ -1,3 +1,4 @@
+※Wikiは[こちら](https://town-of-host-fun.web.app/wiki)からもご覧いただけます<br>
 Wiki最終対応バージョン:v3.1.0.0.β<br>
 **[[Home]]**<br>
 <details open>
