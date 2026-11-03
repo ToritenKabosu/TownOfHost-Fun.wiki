@@ -9,7 +9,7 @@ TownOfHost-FunのWikiにようこそ！<br>
 こちらのWikiでは現在TownOfHost-Fun独自の役職のページしかありませんのでご注意ください。<br>
 TownOfHost, TownOfHost-Kの役職や機能については[こちら](https://github.com/KYMario/TownOfHost-K/wiki)を参照してください。<br>
 ※なお、サイドバーにあるTownOfHost,TownOfHost-Kの役職・TownOfHost-Kの機能などについてはTownOfHost-Kのwikiリンクへと飛ぶようになっております。<br>
-※wikiは[こちら](https://toritenkabosu.github.io/TownOfHost-Fun-Pages/wiki/index.html)からもご覧いただけます。<br>
+※wikiは[こちら](https://town-of-host-fun.web.app/wiki)からもご覧いただけます。<br>
 ただいま作成中ですのでしばらくお待ちください。
 
 ## この Mod について
