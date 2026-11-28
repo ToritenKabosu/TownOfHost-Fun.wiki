@@ -427,10 +427,11 @@ TOH-FがTOH/TOH-Kに設定を追加した役職と、追加設定の一覧です
 <!--site:reject-->
 開発関連
 <!--site:/reject-->
-<!--site:details:開発関連:open-->
+<!--site:details:開発者向け:open-->
 - [[ソースコードとは]]
 - [[Resourcesフォルダ内のファイルの使用について(TOH-F)]]
 - [[役職の移植について]]
+- [[環境変数について]]
 <!--site:/details-->
 
 ****
